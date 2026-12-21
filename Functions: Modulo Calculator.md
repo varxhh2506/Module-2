@@ -11,9 +11,17 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+def result(a, b):
+    print(a % b)
 
-Add code Here
+a = int(input("Enter first number: "))
+
+b = int(input("Enter second number: "))
+
+result(a, b)
 
 ## Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/50f53cf4-ddc9-4c4b-a851-69333f0dfa53" />
 
 ## Result
+Thus, the Python program to calculate the modulo of two numbers using a function was executed successfully.
